@@ -1,0 +1,8 @@
+/data/run01/scxn367/ct/multi-task-bayesian-icl/mysh/show_results.py:67: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  final_results = torch.load(path, map_location="cpu")
+oracle=mcmc  K=1000  (neural rows are K-independent; n = #draws)
+run                  n   KL prefix              KL no_prefix           TV prefix              TV no_prefix         
+-------------------  --  ---------------------  ---------------------  ---------------------  ---------------------
+wmean0_ctx20_60x100  60  0.141395 +/- 0.008256  0.217893 +/- 0.009008  0.178240 +/- 0.005628  0.226950 +/- 0.004783
+wmean4_ctx20_60x100  60  0.062032 +/- 0.005793  0.535524 +/- 0.028363  0.060354 +/- 0.003099  0.157553 +/- 0.004761
+wmean8_ctx20_60x100  60  0.054721 +/- 0.005712  0.881398 +/- 0.029175  0.038191 +/- 0.002276  0.166030 +/- 0.003310

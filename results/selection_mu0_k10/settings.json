@@ -1,0 +1,13 @@
+{
+  "data": "results\\verify_epoch26\\normal_prior\\wmean0_ctx20_60draws_100queries_seed0",
+  "checkpoint": "checkpoints\\multi_task_implicit_learner_logistic_gpt_best_config_d128h8B4096_normal_prior_optuna\\best-model-epoch=26-val_loss=0.22.ckpt",
+  "out": "results\\selection_mu0_k10",
+  "draws": 60,
+  "k": 10,
+  "seed": 42,
+  "threads": 4,
+  "device": "cpu",
+  "torch": "2.15.0+cpu",
+  "queries": 100,
+  "seconds": 231.0911599000683
+}
